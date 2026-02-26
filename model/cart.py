@@ -69,3 +69,4 @@ class Cart:
 
     def get_products(self):
         return self.__products
+

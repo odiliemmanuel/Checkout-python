@@ -23,14 +23,11 @@ class Checkout:
 
 
 
-# https://github.com/odiliemmanuel/Checkout-python.git
 
 
 
 
-
-
-
+# https://github.com/odiliemmanuel/CheckOut.git
 
 
 

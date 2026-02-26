@@ -10,10 +10,17 @@ class Invoice:
        print("=======INVOICE========\n")
        print("Products\t\tQuantity\t\tPrice\n")
 
-       for item in cart.get_products():
-           print(f"{item.get_item_name():>15} {item.get_item_quantity():>} {item.get_item_price():>15}")
+       for item in self.cart.get_products():
+           print(f"{item.get_item_name():>15} {item.get_item_quantity():.2f} {item.get_item_price():>15}")
 
-       print(f"================================\n\t\t\t\t\t\tSubtotal: {self.subtotal}\n")
-       print(f"\t\t\t\t\t\tTotal Cost: {self.vat:< 15}")
-       print(f"\t\t\t\t\t\tTotal Cost: {self.total_cost:< 15}")
+       print(f"Subtotal: {self.subtotal:.2f}")
+       print(f"VAT(7.5%) : \t {self.vat:.2f}")
+       print(f"Total Cost :  \t{self.total_cost:< 15}")
+       print("=======================\n")
 
+
+    def get_total(self):
+        return self.total_cost
+
+    def get_vat(self):
+        return self.vat
